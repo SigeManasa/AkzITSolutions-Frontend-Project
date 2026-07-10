@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BusinessPro</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">🏥 CarePlus Hospital</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#doctors">Doctors</a></li>
+            <li><a href="#appointment">Appointment</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Your Health, Our Priority</h1>
+            <p>Advanced Healthcare With Compassion & Excellence</p>
+
+            <button class="btn" onclick="document.getElementById('appointment').scrollIntoView({behavior:'smooth'})">
+                Book Appointment
+            </button>
+        </div>
+    </section><!-- About -->
+    <section class="section" id="about">
+        <h2 class="section-title">About Us</h2>
+        <p>
+            CarePlus Hospital is committed to providing exceptional healthcare
+            services with state-of-the-art technology and experienced medical
+            professionals. We deliver quality treatment with compassion,
+            innovation, and patient-centered care.
+        </p>
+    </section>
+    <section class="stats">
+        <div class="stat">
+            <h2 class="counter" data-target="100">0</h2>
+            <p>Expert Doctors</p>
+        </div>
+        <div class="stat">
+            <h2 class="counter" data-target="50000">0</h2>
+            <p>Happy Patients</p>
+        </div>
+        <div class="stat">
+            <h2 class="counter" data-target="25">0</h2>
+            <p>Years Experience</p>
+        </div>
+        <div class="stat">
+            <h2>24/7</h2>
+            <p>Emergency Care</p>
+        </div>
+    </section>
+    <section class="section" id="services">
+        <h2 class="section-title">Our Services</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="card-content">
+                    <h3>❤️ Cardiology</h3>
+                    <p>Heart care, ECG, angioplasty, and cardiac surgery.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>🧠 Neurology</h3>
+                    <p>Brain and nervous system diagnosis and treatment.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>🦴 Orthopedics</h3>
+                    <p>Bone, joint, and sports injury treatments.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>👶 Pediatrics</h3>
+                    <p>Specialized healthcare services for children.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>🦷 Dental Care</h3>
+                    <p>Advanced dental and oral healthcare services.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>👁 Eye Care</h3>
+                    <p>Vision testing and eye treatment services.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section" id="doctors">
+        <h2 class="section-title">Our Specialists</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600" alt="Doctor">
+                <div class="card-content">
+                    <h3>Dr. John Smith</h3>
+                    <p>Cardiologist</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=600" alt="Doctor">
+                <div class="card-content">
+                    <h3>Dr. Sarah Lee</h3>
+                    <p>Neurologist</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600" alt="Doctor">
+                <div class="card-content">
+                    <h3>Dr. David Wilson</h3>
+                    <p>Pediatrician</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=600" alt="Doctor">
+                <div class="card-content">
+                    <h3>Dr. Emily Carter</h3>
+                    <p>Orthopedic Surgeon</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=600" alt="Doctor">
+                <div class="card-content">
+                    <h3>Dr. Sophia Anderson</h3>
+                    <p>Gynecologist</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=600" alt="Doctor">
+                <div class="card-content">
+                    <h3>Dr. Michael Brown</h3>
+                    <p>Dentist</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section" id="appointment">
+        <h2 class="section-title">Book Appointment</h2>
+        <div class="appointment">
+            <form id="appointmentForm">
+                <input type="text" id="name" placeholder="Patient Name" required>
+                <input type="email" id="email" placeholder="Email Address" required>
+                <select required>
+                    <option>Select Department</option>
+                    <option>Cardiology</option>
+                    <option>Neurology</option>
+                    <option>Orthopedics</option>
+                    <option>Pediatrics</option>
+                    <option>Dental Care</option>
+                </select>
+                <input type="date" required>
+                <button type="submit" class="submit-btn">
+                    Submit Appointment
+                </button>
+            </form>
+            <p id="msg"></p>
+        </div>
+    </section>
+    <section class="emergency">
+        <h2>24/7 Emergency Care Available</h2>
+        <p>📞 +91 98765 43210</p>
+        <button class="btn" onclick="callEmergency()">
+            Emergency Call
+        </button>
+    </section>
+    <section class="section" id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <p>Email: careplushospital@gmail.com</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Address: Healthcare Avenue, India</p>
+    </section>
+    <footer>
+        <p>© <span id="year"></span> CarePlus Hospital. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+    ```
+
+</body>
+
+</html>
